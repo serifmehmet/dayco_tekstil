@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dayco Tekstil | İç Giyim Üretimi</title>
+<meta name="description" content="Dayco Tekstil: tekstil sektöründeki deneyimi ve güçlü üretim altyapısıyla iç giyim sektörüne değer katıyor.">
+<meta name="theme-color" content="#185C9B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dayco Tekstil | İç Giyim Üretimi">
+<meta property="og:description" content="Dayco Tekstil: tekstil sektöründeki deneyimi ve güçlü üretim altyapısıyla iç giyim sektörüne değer katıyor.">
+<meta property="og:image" content="assets/dayco_3.jpeg">
+<meta property="og:locale" content="tr_TR">
+<link rel="icon" href="assets/dayco_tekstil_logo_crop.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap&subset=latin-ext" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root {
+  --color-primary: #185C9B;
+  --color-primary-hover: #124A7E;
+  --color-primary-active: #0F3E6B;
+  --color-primary-soft: #E8F0F8;
+  --color-accent: #C8B79E;
+  --color-text: #0F2338;
+  --color-text-muted: #4A5A6E;
+  --color-bg: #FFFFFF;
+  --color-surface: #F5F7FA;
+  --color-border: #DDE3EA;
+  --color-focus: #185C9B;
+  --color-on-primary: #FFFFFF;
+
+  --font-heading: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --fs-display: clamp(2.5rem, 1.6rem + 4vw, 4.5rem);
+  --fs-h2: clamp(1.875rem, 1.4rem + 2vw, 2.75rem);
+  --fs-quote: clamp(2rem, 1.3rem + 3.2vw, 3.5rem);
+  --fs-lead: clamp(1.125rem, 1.05rem + .3vw, 1.375rem);
+  --fs-body: clamp(1rem, .95rem + .25vw, 1.125rem);
+  --fs-small: .875rem;
+  --fs-eyebrow: .8125rem;
+
+  --space-1: .25rem; --space-2: .5rem; --space-3: 1rem; --space-4: 1.5rem;
+  --space-5: 2rem; --space-6: 3rem; --space-7: 4rem; --space-8: 6rem; --space-9: 9rem;
+
+  --container: 1200px;
+  --pad-x: 20px;
+  --gap: 16px;
+  --header-h: 64px;
+  --section-pad: clamp(72px, 10vw, 144px);
+  --radius: 4px;
+  --radius-pill: 999px;
+  --ease-reveal: cubic-bezier(.2, .7, .2, 1);
+}
+@media (min-width: 600px) { :root { --pad-x: 32px; --gap: 24px; } }
+@media (min-width: 900px) { :root { --pad-x: 40px; --header-h: 80px; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: 1.75;
+  color: var(--color-text);
+  background: var(--color-bg);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, p, figure, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2 { font-family: var(--font-heading); font-weight: 500; text-wrap: balance; }
+p { text-wrap: pretty; max-width: 62ch; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+section[id] { scroll-margin-top: 88px; }
+
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--pad-x); }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: var(--gap); }
+@media (min-width: 900px) { .grid { grid-template-columns: repeat(12, 1fr); } }
+
+.eyebrow {
+  font-size: var(--fs-eyebrow);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-3);
+}
+.h2 { font-size: var(--fs-h2); line-height: 1.15; color: var(--color-text); }
+.section { padding-block: var(--section-pad); }
+.section--surface { background: var(--color-surface); }
+.section-head { margin-bottom: var(--space-5); }
+@media (min-width: 900px) { .section-head { margin-bottom: var(--space-6); } }
+
+/* Skip link */
+.skip-link {
+  position: absolute; left: var(--space-3); top: -100px; z-index: 100;
+  background: var(--color-primary); color: var(--color-on-primary);
+  padding: 12px 20px; border-radius: var(--radius-pill); font-weight: 600; font-size: var(--fs-small);
+}
+.skip-link:focus { top: var(--space-3); }
+
+/* Buttons & links */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 14px 28px;
+  background: var(--color-primary); color: var(--color-on-primary);
+  font-family: var(--font-body); font-weight: 600; font-size: 1rem; line-height: 1.2;
+  border: 0; border-radius: var(--radius-pill); cursor: pointer;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+.btn:hover { background: var(--color-primary-hover); transform: translateY(-1px); }
+.btn:active { background: var(--color-primary-active); transform: translateY(0); }
+.link-arrow {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 48px;
+  color: var(--color-primary); font-weight: 600;
+  border-bottom: 1px solid transparent; transition: border-color 180ms ease;
+}
+.link-arrow:hover { border-bottom-color: var(--color-primary); }
+.link-arrow .arrow { display: inline-block; transition: transform 180ms ease; }
+.link-arrow:hover .arrow { transform: translateX(4px); }
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  height: var(--header-h);
+  background: rgba(255, 255, 255, .92);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  box-shadow: 0 1px 0 transparent;
+  transition: box-shadow 200ms ease;
+}
+.site-header.is-scrolled { box-shadow: 0 1px 0 var(--color-border); }
+.header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; }
+.logo { display: inline-flex; align-items: center; min-height: 44px; }
+.logo img { height: 32px; width: auto; }
+@media (min-width: 900px) { .logo img { height: 40px; } }
+
+.menu-toggle {
+  width: 44px; height: 44px; padding: 0; background: none; border: 0; cursor: pointer;
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px;
+  color: var(--color-text);
+}
+.menu-toggle span { display: block; width: 24px; height: 2px; background: currentColor; transition: transform 200ms ease; }
+.menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(4.5px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-4.5px) rotate(-45deg); }
+
+.nav-list {
+  position: absolute; top: 100%; left: 0; right: 0;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  opacity: 0; visibility: hidden; transform: translateY(-8px);
+  transition: opacity 200ms ease, transform 200ms ease, visibility 0s linear 200ms;
+}
+.nav-list.is-open { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+.nav-list li + li { border-top: 1px solid var(--color-border); }
+.nav-list a {
+  display: flex; align-items: center; min-height: 56px; padding-inline: var(--pad-x);
+  font-size: 1.25rem; font-weight: 500; color: var(--color-text);
+}
+.nav-list a[aria-current="true"] { color: var(--color-primary); }
+
+@media (min-width: 900px) {
+  .menu-toggle { display: none; }
+  .nav-list {
+    position: static; display: flex; gap: 40px; background: none; border: 0;
+    opacity: 1; visibility: visible; transform: none; transition: none;
+  }
+  .nav-list li + li { border: 0; }
+  .nav-list a {
+    position: relative; display: inline-flex; min-height: 44px; padding: 0;
+    font-size: .9375rem; font-weight: 500;
+    transition: color 200ms ease;
+  }
+  .nav-list a::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 6px; height: 2px;
+    background: var(--color-primary);
+    transform: scaleX(0); transform-origin: left; transition: transform 200ms ease;
+  }
+  .nav-list a:hover { color: var(--color-primary); }
+  .nav-list a:hover::after, .nav-list a[aria-current="true"]::after { transform: scaleX(1); }
+}
+
+/* Hero */
+.hero { padding-block: 40px var(--space-7); }
+.hero-grid { align-items: center; }
+.hero-text { grid-column: 1 / -1; }
+.hero-eyebrow { display: flex; align-items: center; gap: 12px; }
+.hero-eyebrow .line { width: 32px; height: 2px; background: var(--color-accent); flex: none; }
+.hero h1 { font-size: var(--fs-display); line-height: 1.08; letter-spacing: -.01em; margin-bottom: var(--space-4); }
+.hero-lead { font-size: var(--fs-lead); line-height: 1.6; color: var(--color-text-muted); max-width: 36ch; margin-bottom: var(--space-5); }
+.hero-actions { display: flex; flex-direction: column; align-items: stretch; gap: var(--space-2); }
+.hero-actions .link-arrow { justify-content: center; }
+.hero-media { grid-column: 1 / -1; margin-top: var(--space-6); position: relative; }
+.hero-media img {
+  width: 100%; aspect-ratio: 4 / 5; max-height: 70vh; object-fit: cover; object-position: 30% 50%;
+  border-radius: var(--radius);
+}
+@media (min-width: 600px) {
+  .hero-actions { flex-direction: row; align-items: center; gap: var(--space-4); }
+  .hero-actions .link-arrow { justify-content: flex-start; }
+}
+@media (min-width: 900px) {
+  .hero { padding-block: var(--space-6); min-height: min(820px, calc(100vh - var(--header-h))); display: flex; align-items: center; }
+  .hero > .container { width: 100%; }
+  .hero-text { grid-column: 1 / 7; }
+  .hero-media { grid-column: 8 / 13; margin-top: 0; }
+  .hero-media img { max-height: none; }
+  .hero-media::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    border: 1px solid var(--color-border); border-radius: var(--radius);
+    transform: translate(16px, 16px);
+  }
+}
+
+/* About */
+.about-grid { row-gap: var(--space-3); }
+.about-side, .about-main { grid-column: 1 / -1; }
+@media (min-width: 900px) {
+  .about-side { grid-column: 1 / 5; }
+  .about-main { grid-column: 5 / 13; }
+}
+.about-quote {
+  font-style: italic; font-size: var(--fs-quote); line-height: 1.15; color: var(--color-primary);
+}
+.about-rule { display: block; width: 48px; height: 2px; background: var(--color-accent); margin-block: var(--space-5); }
+.about-main p + p { margin-top: var(--space-4); }
+.about-main .intro { font-size: var(--fs-lead); line-height: 1.6; }
+.about-close {
+  margin-top: var(--space-6); padding-top: var(--space-6); border-top: 1px solid var(--color-border);
+  font-size: var(--fs-lead); font-weight: 600; line-height: 1.6; max-width: 40ch;
+}
+.about-close .brand { color: var(--color-primary); }
+
+/* Gallery */
+.gallery { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
+.gallery figure { overflow: hidden; border-radius: var(--radius); background: var(--color-surface); }
+.gallery img { width: 100%; object-fit: cover; object-position: center; filter: saturate(.92); transition: transform 500ms ease-out; }
+.gallery .p img { aspect-ratio: 4 / 5; }
+.gallery .f img { aspect-ratio: 4 / 3; }
+.gallery .g1 img { object-position: center 40%; }
+.gallery .g4 img { object-position: center 35%; }
+@media (min-width: 600px) {
+  .gallery { grid-template-columns: repeat(2, 1fr); align-items: start; }
+  .gallery .p img { aspect-ratio: 4 / 3; object-position: center 40%; }
+}
+@media (min-width: 900px) {
+  .gallery { grid-template-columns: repeat(3, 1fr); }
+  .gallery .p img { aspect-ratio: 4 / 5; }
+  .gallery .g1 img { object-position: center 40%; }
+  .gallery .g2 img { object-position: center; }
+  .gallery .g4 img { object-position: center 35%; }
+}
+@media (hover: hover) {
+  .gallery figure:hover img { transform: scale(1.03); }
+}
+
+/* Contact */
+.contact-grid { row-gap: var(--space-5); }
+.contact-head, .contact-info { grid-column: 1 / -1; }
+@media (min-width: 900px) {
+  .contact-head { grid-column: 1 / 7; }
+  .contact-info { grid-column: 7 / 13; }
+}
+.contact-row { border-top: 1px solid var(--color-border); padding-block: var(--space-4); }
+.contact-label {
+  font-size: var(--fs-eyebrow); font-weight: 600; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--color-text-muted); line-height: 1.4; margin-bottom: var(--space-2);
+}
+.contact-value { font-size: var(--fs-lead); line-height: 1.6; font-style: normal; overflow-wrap: anywhere; }
+.contact-value a {
+  color: var(--color-primary); border-bottom: 1px solid transparent; transition: border-color 180ms ease;
+}
+.contact-value a:hover { border-bottom-color: var(--color-primary); }
+.contact-cta { margin-top: var(--space-4); }
+.contact-cta .btn { width: 100%; }
+@media (min-width: 600px) { .contact-cta .btn { width: auto; } }
+
+/* Footer */
+.site-footer { background: var(--color-bg); border-top: 1px solid var(--color-border); padding-block: var(--space-6); }
+.footer-top { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+.footer-top .logo img { height: 32px; }
+.footer-nav { display: flex; flex-direction: column; }
+.footer-nav a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  font-size: var(--fs-small); font-weight: 500; line-height: 1.5; letter-spacing: .02em;
+  color: var(--color-text-muted); transition: color 180ms ease;
+}
+.footer-nav a:hover { color: var(--color-primary); text-decoration: underline; text-underline-offset: 4px; }
+.copyright { margin-top: var(--space-4); font-size: var(--fs-small); font-weight: 500; letter-spacing: .02em; line-height: 1.5; color: var(--color-text-muted); }
+@media (min-width: 900px) {
+  .footer-top { flex-direction: row; align-items: center; justify-content: space-between; }
+  .footer-nav { flex-direction: row; gap: var(--space-4); }
+}
+
+/* Reveal */
+html.js .reveal {
+  opacity: 0; transform: translateY(16px);
+  transition: opacity 600ms var(--ease-reveal), transform 600ms var(--ease-reveal);
+  transition-delay: calc(min(var(--i, 0), 5) * 80ms);
+}
+html.js .reveal.is-visible { opacity: 1; transform: none; }
+html.js .hero-text .reveal { transition-duration: 700ms; transition-delay: calc(var(--d, 0) * 100ms); }
+html.js .hero-media.reveal { transform: none; transition: opacity 900ms ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  html.js .reveal { opacity: 1; transform: none; }
+  .btn:hover, .link-arrow:hover .arrow, .gallery figure:hover img { transform: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#anasayfa"><img src="assets/dayco_tekstil_logo_crop.jpeg" alt="Dayco Tekstil" width="1520" height="400"></a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-list" aria-label="Menüyü aç">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+    <nav aria-label="Ana menü">
+      <ul class="nav-list" id="nav-list">
+        <li><a href="#hakkimizda">Hakkımızda</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="icerik">
+  <section class="hero" id="anasayfa" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="grid hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow hero-eyebrow reveal" style="--d:1"><span class="line" aria-hidden="true"></span>İç giyim üretimi</p>
+          <h1 id="hero-title" class="reveal" style="--d:1">Dayco Tekstil</h1>
+          <p class="hero-lead reveal" style="--d:2">İç giyim üretiminde güvenilir ortağınız</p>
+          <div class="hero-actions reveal" style="--d:3">
+            <a class="btn" href="#iletisim">İletişime Geçin</a>
+            <a class="link-arrow" href="#galeri">Galeriyi Gör <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-media reveal">
+          <img src="assets/dayco_3.jpeg" alt="Siyah, bej ve beyaz iç giyim ürünleri ve pamuk dalı" width="1065" height="1600" fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--surface" id="hakkimizda" aria-labelledby="hakkimizda-title">
+    <div class="container">
+      <div class="grid about-grid">
+        <div class="about-side">
+          <p class="eyebrow reveal">Hakkımızda</p>
+        </div>
+        <div class="about-main">
+          <h2 class="about-quote reveal" id="hakkimizda-title">Gücümüz Üretimimiz, Kalitemiz İmzamız.</h2>
+          <span class="about-rule reveal" aria-hidden="true"></span>
+          <p class="intro reveal">Dayco Tekstil olarak, tekstil sektöründeki deneyimimiz, güçlü üretim altyapımız ve kalite odaklı yaklaşımımızla iç giyim sektörüne değer katıyoruz.</p>
+          <p class="reveal">Modern üretim anlayışımızı, yenilikçi teknolojiler ve titiz işçilikle birleştirerek yüksek kalite standartlarında ürünler geliştiriyoruz.</p>
+          <p class="reveal">Her aşamada kaliteyi, güveni ve sürdürülebilirliği ön planda tutarak yalnızca bugünün değil, geleceğin ihtiyaçlarına da cevap veriyoruz.</p>
+          <p class="about-close reveal"><span class="brand">Dayco Tekstil</span> – Kaliteyle Üretiyor, Güvenle Büyüyoruz.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="galeri" aria-labelledby="galeri-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Galeri</p>
+        <h2 class="h2" id="galeri-title">Ürünlerimiz ve Üretim Alanımız</h2>
+      </div>
+      <div class="gallery">
+        <figure class="p g1 reveal" style="--i:0"><img src="assets/dayco_1.jpeg" alt="Kırık beyaz iki adet erkek boxer" width="900" height="1125" loading="lazy" decoding="async" sizes="(min-width:1200px) 373px, (min-width:900px) 31vw, (min-width:600px) 46vw, 100vw"></figure>
+        <figure class="p g2 reveal" style="--i:1"><img src="assets/dayco_2.jpeg" alt="Lacivert pamuklu kumaş ve koyu lacivert lastikli bel bandı yakın çekim" width="1200" height="1254" loading="lazy" decoding="async" sizes="(min-width:1200px) 373px, (min-width:900px) 31vw, (min-width:600px) 46vw, 100vw"></figure>
+        <figure class="p g4 reveal" style="--i:2"><img src="assets/dayco_4.jpeg" alt="Açık gri, koyu gri ve vizon renkli üç iç giyim ürünü" width="1024" height="1536" loading="lazy" decoding="async" sizes="(min-width:1200px) 373px, (min-width:900px) 31vw, (min-width:600px) 46vw, 100vw"></figure>
+        <figure class="f reveal" style="--i:3"><img src="assets/dayco_5.jpeg" alt="Dikiş makinelerinin bulunduğu üretim atölyesi" width="1600" height="1200" loading="lazy" decoding="async" sizes="(min-width:1200px) 373px, (min-width:900px) 31vw, (min-width:600px) 46vw, 100vw"></figure>
+        <figure class="f reveal" style="--i:4"><img src="assets/dayco_6.jpeg" alt="Kumaş ve ürün yığınlarının bulunduğu kesim ve depolama alanı" width="1600" height="1200" loading="lazy" decoding="async" sizes="(min-width:1200px) 373px, (min-width:900px) 31vw, (min-width:600px) 46vw, 100vw"></figure>
+        <figure class="f reveal" style="--i:5"><img src="assets/dayco_7.jpeg" alt="Dayco Tekstil yönetim ofisi" width="1600" height="1200" loading="lazy" decoding="async" sizes="(min-width:1200px) 373px, (min-width:900px) 31vw, (min-width:600px) 46vw, 100vw"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--surface" id="iletisim" aria-labelledby="iletisim-title">
+    <div class="container">
+      <div class="grid contact-grid">
+        <div class="contact-head reveal">
+          <p class="eyebrow">İletişim</p>
+          <h2 class="h2" id="iletisim-title">Bizimle İletişime Geçin</h2>
+        </div>
+        <div class="contact-info">
+          <div class="contact-row reveal">
+            <p class="contact-label">Adres</p>
+            <address class="contact-value">Nuripaşa mah. 22/6 sok. no:8-10A Zeytinburnu/İstanbul</address>
+          </div>
+          <div class="contact-row reveal">
+            <p class="contact-label">E-posta</p>
+            <p class="contact-value"><a href="mailto:berkan@daycotekstil.com">berkan@daycotekstil.com</a></p>
+          </div>
+          <div class="contact-cta reveal">
+            <a class="btn" href="mailto:berkan@daycotekstil.com">E-posta Gönderin</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <a class="logo" href="#anasayfa"><img src="assets/dayco_tekstil_logo_crop.jpeg" alt="Dayco Tekstil" width="1520" height="400" loading="lazy" decoding="async"></a>
+      <nav aria-label="Alt menü" class="footer-nav">
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> Dayco Tekstil. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var header = document.getElementById('site-header');
+  var toggle = document.getElementById('menu-toggle');
+  var list = document.getElementById('nav-list');
+
+  // Yıl
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Header scroll çizgisi
+  function onScroll() { header.classList.toggle('is-scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Mobil menü
+  function setMenu(open, returnFocus) {
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+    list.classList.toggle('is-open', open);
+    if (open) { list.querySelector('a').focus(); }
+    else if (returnFocus) { toggle.focus(); }
+  }
+  toggle.addEventListener('click', function () {
+    setMenu(toggle.getAttribute('aria-expanded') !== 'true', true);
+  });
+  list.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setMenu(false, false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') setMenu(false, true);
+  });
+  var mq = window.matchMedia('(min-width: 900px)');
+  (mq.addEventListener ? mq.addEventListener.bind(mq, 'change') : mq.addListener.bind(mq))(function () {
+    if (mq.matches) setMenu(false, false);
+  });
+
+  // Scroll reveal
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('is-visible'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  }
+
+  // Aktif nav bölümü
+  if ('IntersectionObserver' in window) {
+    var links = {};
+    list.querySelectorAll('a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        Object.keys(links).forEach(function (id) {
+          if (id === en.target.id) links[id].setAttribute('aria-current', 'true');
+          else links[id].removeAttribute('aria-current');
+        });
+        if (!links[en.target.id]) Object.keys(links).forEach(function (id) { links[id].removeAttribute('aria-current'); });
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    document.querySelectorAll('main section[id]').forEach(function (s) { spy.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
